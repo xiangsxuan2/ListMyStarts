@@ -404,7 +404,7 @@
 402. [DevToys](https://github.com/DevToys-app/DevToys)	[A Swiss Army knife for developers.A Swiss Army knife for developers.]
 403. [ContextMenuManager](https://github.com/BluePointLilac/ContextMenuManager)	[🖱️ 纯粹的Windows右键菜单管理程序🖱️ 纯粹的Windows右键菜单管理程序]
 404. [SophiApp](https://github.com/Sophia-Community/SophiApp)	[:zap: The most powerful open source tweaker on GitHub for fine-tuning Windows 10 & Windows 11:zap: The most powerful open source tweaker on GitHub for fine-tuning Windows 10 & Windows 11]
-405. [Tai](https://github.com/Planshit/Tai)	[👻 在Windows上统计软件使用时长和网站浏览时长👻 在Windows上统计软件使用时长和网站浏览时长]
+405. [Tai](https://github.com/woijfwefw/Tai)	[👻 在Windows上统计软件使用时长和网站浏览时长👻 在Windows上统计软件使用时长和网站浏览时长]
 406. [GeekDesk](https://github.com/BookerLiu/GeekDesk)	[🔥小巧、美观的桌面快速启动工具     Small, beautiful desktop quickstart management tool with integrated Everything search🔥小巧、美观的桌面快速启动工具     Small, beautiful desktop quickstart management tool with integrated Everything search]
 407. [Facepunch.Steamworks](https://github.com/Facepunch/Facepunch.Steamworks)	[Another fucking c# Steamworks implementationAnother fucking c# Steamworks implementation]
 408. [Monitorian](https://github.com/emoacht/Monitorian)	[A Windows desktop tool to adjust the brightness of multiple monitors with easeA Windows desktop tool to adjust the brightness of multiple monitors with ease]
