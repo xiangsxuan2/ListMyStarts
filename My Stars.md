@@ -156,7 +156,7 @@
 154. [awesome-vuepress](https://github.com/vuepress/awesome-vuepress)	[🎉 A curated list of awesome things related to VuePress🎉 A curated list of awesome things related to VuePress]
 155. [daily](https://github.com/dailydotdev/daily)	[daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source.daily.dev is the personalized developer news feed and community. Get the best tech content from all over the web in your browser new tab or on mobile. Free and open source.]
 156. [WPFDarkTheme](https://github.com/AngryCarrot789/WPFDarkTheme)	[A small WPF (and WIP Avalonia) theme library, with 6 built in themes which are easily copy and pasteable, and the MainWindow shows off the themesA small WPF (and WIP Avalonia) theme library, with 6 built in themes which are easily copy and pasteable, and the MainWindow shows off the themes]
-157. [DevWeekly](https://github.com/Jackpopc/DevWeekly)	[每周五发布，精选优质开发者内容，包括开源项目、工具资源、技术文章等方面。每周五发布，精选优质开发者内容，包括开源项目、工具资源、技术文章等方面。]
+157. [AIWeekly](https://github.com/Jackpopc/AIWeekly)	[每周五发布，精选优质开发者内容，包括开源项目、工具资源、技术文章等方面。每周五发布，精选优质开发者内容，包括开源项目、工具资源、技术文章等方面。]
 158. [weekly](https://github.com/ljinkai/weekly)	[独立开发产品变现周刊，每周五发布。独立开发产品变现周刊，每周五发布。]
 159. [weekly](https://github.com/ruanyf/weekly)	[科技爱好者周刊，每周五发布科技爱好者周刊，每周五发布]
 160. [weekly](https://github.com/zenany/weekly)	[汇总平时看到的好文章...汇总平时看到的好文章...]
